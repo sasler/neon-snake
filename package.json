@@ -1,0 +1,22 @@
+{
+    "name": "neon-snake",
+    "version": "1.0.0",
+    "description": "A modern, flashy Snake game with animations and sound",
+    "main": "dist/game.js",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "watch": "tsc --watch",
+        "serve": "npx http-server -p 8080 -o",
+        "dev": "concurrently \"npm run watch\" \"npm run serve\"",
+        "start": "npm run build && npm run serve"
+    },
+    "keywords": ["snake", "game", "typescript", "canvas"],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.3.0",
+        "concurrently": "^8.2.0",
+        "http-server": "^14.1.1"
+    }
+}

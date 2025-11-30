@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Neon Snake</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="background-effects">
+            <div class="grid-lines"></div>
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+            <div class="glow-orb orb-3"></div>
+        </div>
+        
+        <header class="game-header">
+            <h1 class="title">NEON SNAKE</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <span class="score-label">SCORE</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="score-box high-score">
+                    <span class="score-label">HIGH SCORE</span>
+                    <span class="score-value" id="high-score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-area">
+            <canvas id="gameCanvas"></canvas>
+            <div class="canvas-glow"></div>
+        </main>
+
+        <div class="overlay" id="startOverlay">
+            <div class="overlay-content">
+                <h2 class="overlay-title">🐍 NEON SNAKE 🐍</h2>
+                <p class="overlay-text">Use Arrow Keys or WASD to move</p>
+                <button class="neon-button" id="startButton">
+                    <span>START GAME</span>
+                </button>
+                <div class="controls-hint">
+                    <div class="key">W</div>
+                    <div class="key-row">
+                        <div class="key">A</div>
+                        <div class="key">S</div>
+                        <div class="key">D</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="overlay hidden" id="gameOverOverlay">
+            <div class="overlay-content game-over-content">
+                <h2 class="overlay-title game-over-text">GAME OVER</h2>
+                <div class="final-score">
+                    <span>FINAL SCORE</span>
+                    <span class="final-score-value" id="finalScore">0</span>
+                </div>
+                <div class="new-high-score hidden" id="newHighScore">🎉 NEW HIGH SCORE! 🎉</div>
+                <button class="neon-button" id="restartButton">
+                    <span>PLAY AGAIN</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="pause-indicator hidden" id="pauseIndicator">
+            <span>PAUSED</span>
+        </div>
+
+        <footer class="game-footer">
+            <div class="footer-controls">
+                <button class="icon-button" id="soundToggle" title="Toggle Sound">
+                    🔊
+                </button>
+                <button class="icon-button" id="pauseButton" title="Pause (Space)">
+                    ⏸️
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="dist/game.js" type="module"></script>
+</body>
+</html>
